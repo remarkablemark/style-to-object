@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.3](https://github.com/remarkablemark/style-to-object/compare/v2.0.2...v2.0.3) (2026-12-22)
+
+
+### Build System
+
+* **deps:** bump inline-style-parser from 0.2.9 to 0.2.10 ([#1141](https://github.com/remarkablemark/style-to-object/issues/1141)) ([73a94a4](https://github.com/remarkablemark/style-to-object/commit/73a94a404a51e58f528454b569c200abcc0077a4))
+
 ## [2.0.2](https://github.com/remarkablemark/style-to-object/compare/v2.0.1...v2.0.2) (2026-07-06)
 
 
