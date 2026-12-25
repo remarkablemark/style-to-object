@@ -154,7 +154,8 @@ export const invalids = [
   '',
   {},
   ['Array'],
-  () => Function,
+  // v8 ignore next
+  () => {}, // eslint-disable-line @typescript-eslint/no-empty-function
   new Date(),
 
   // missing value

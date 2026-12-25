@@ -12,7 +12,7 @@ const baseConfig = {
   },
 } satisfies UserConfig;
 
-const umdBase = {
+const umdConfig = {
   ...baseConfig,
   format: 'umd' as const,
   outDir: 'dist',
@@ -20,7 +20,7 @@ const umdBase = {
   deps: {
     alwaysBundle: external,
   },
-};
+} satisfies UserConfig;
 
 export default defineConfig([
   // ESM build
@@ -47,7 +47,7 @@ export default defineConfig([
 
   // UMD build (unminified)
   {
-    ...umdBase,
+    ...umdConfig,
     outputOptions: {
       entryFileNames: 'style-to-object.js',
     },
@@ -55,7 +55,7 @@ export default defineConfig([
 
   // UMD build (minified)
   {
-    ...umdBase,
+    ...umdConfig,
     minify: true,
     outputOptions: {
       entryFileNames: 'style-to-object.min.js',
