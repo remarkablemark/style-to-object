@@ -2,7 +2,13 @@
   "name": "style-to-object",
   "version": "2.0.3",
   "description": "Parse CSS inline style to JavaScript object.",
-  "author": "Mark <mark@remarkablemark.org>",
+  "author": "Mark <mark@remarkablemark.org> (https://remarkabl.org)",
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/remarkablemark"
+    }
+  ],
   "main": "./cjs/index.js",
   "module": "./esm/index.mjs",
   "types": "./cjs/index.d.ts",
@@ -22,13 +28,13 @@
     "lint": "eslint .",
     "lint:fix": "npm run lint -- --fix",
     "lint:package": "publint",
-    "lint:tsc": "tsc --project tsconfig.test.json",
+    "lint:tsc": "tsc",
     "prepare": "husky",
     "prepublishOnly": "run-s clean build lint lint:tsc test",
-    "test": "jest",
-    "test:ci": "CI=true jest --ci --colors --coverage",
+    "test": "vitest run",
+    "test:ci": "npm test -- --coverage",
     "test:esm": "npm run build && node --test **/*.test.mjs",
-    "test:watch": "npm run test -- --watch"
+    "test:watch": "vitest --watch"
   },
   "repository": {
     "type": "git",
@@ -53,22 +59,20 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
-    "@types/jest": "30.0.0",
     "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-simple-import-sort": "14.0.0",
     "husky": "9.1.7",
-    "jest": "30.5.2",
     "lint-staged": "17.7.1",
     "npm-run-all": "4.1.5",
     "prettier": "3.10.3",
     "publint": "0.3.25",
-    "ts-jest": "29.4.15",
-    "ts-node": "10.9.2",
     "tsdown": "0.23.11",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0"
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2"
   },
   "files": [
     "/cjs",

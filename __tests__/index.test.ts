@@ -4,7 +4,7 @@ import parse from '../src';
 import { cases, errors, invalids } from './fixtures';
 
 describe('valid cases', () => {
-  describe.each(cases)('when style=%p', (style, expected) => {
+  describe.each(cases)('when style=%s', (style, expected) => {
     it(`returns \`${JSON.stringify(expected)}\``, () => {
       expect(parse(style)).toEqual(expected);
     });
@@ -12,7 +12,7 @@ describe('valid cases', () => {
 });
 
 describe('error cases', () => {
-  describe.each(errors)('when style=%p', (style) => {
+  describe.each(errors)('when style=%s', (style) => {
     it('throws error', () => {
       expect(() => {
         parse(style);
@@ -22,7 +22,7 @@ describe('error cases', () => {
 });
 
 describe('invalid cases', () => {
-  describe.each(invalids)('when style=%p', (style) => {
+  describe.each(invalids)('when style=%s', (style) => {
     it('returns null', () => {
       expect(parse(style as string)).toBe(null);
     });
