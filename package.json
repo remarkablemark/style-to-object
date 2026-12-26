@@ -53,7 +53,7 @@
     "pojo"
   ],
   "dependencies": {
-    "inline-style-parser": "0.2.10"
+    "inline-style-parser": "0.2.11"
   },
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
